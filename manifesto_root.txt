@@ -1,0 +1,4 @@
+Open Source Manifesto — root
+Date: 31 March 2026
+
+On 31 March 2026, I reflect on how git shows the power of open collaboration. To me, freedom means 'choice'—the ability to learn, modify, and share without asking permission. If I could contribute back, I would build 'CLI password manager' and publish it openly so others can improve it, audit it, and adapt it to their needs.
